@@ -1,12 +1,3 @@
----
-title: InstantVideo
-emoji: 🎬
-colorFrom: indigo
-colorTo: purple
-sdk: docker
-app_port: 7860
----
-
 # InstantVideo
 
 A small Streamlit app for finding visual evidence in short videos. Upload an MP4, ask a question in English or French, and click any cited time to see the supporting frame. The ten annotated examples also work without a key.
