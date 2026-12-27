@@ -1,0 +1,16 @@
+[server]
+headless = true
+maxUploadSize = 50
+maxMessageSize = 100
+enableXsrfProtection = true
+[browser]
+gatherUsageStats = false
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+[theme]
+base = "dark"
+backgroundColor = "#0d0e13"
+secondaryBackgroundColor = "#18191f"
+primaryColor = "#a393ff"
+textColor = "#f6f5ff"
